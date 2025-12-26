@@ -1,0 +1,36 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://danakarthik7:Karthik%4001@cluster0.k4wehyl.mongodb.net/journaldb?retryWrites=true&w=majority
+      database: journaldb
+      auto-index-creation: true
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username:
+    password:
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+server:
+  port: 8081
+  servlet:
+    context-path: /journal
+logging:
+  level:
+    com:
+      SpringBoot:
+        journalApp: DEBUG
+
+
+
+#if the journaldb database is not present in database then it create a new one with name of journaldb
+
+
+#if the database has the username and password then we use the
+
+#spring.data.mongodb.username=username
+#spring.data.mongodb.password=passwprd
